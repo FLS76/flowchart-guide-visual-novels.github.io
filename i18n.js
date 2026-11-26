@@ -235,7 +235,16 @@
         // ===== Wolf Girl =====
         "Представляю вам блок-схему визуальной новеллы Kemono Musume no Sodatekata (How to Raise a Wolf Girl).": "Here is the flowchart for the visual novel Kemono Musume no Sodatekata (How to Raise a Wolf Girl).",
         "У кого-то реально возникают трудности в прохождении этой новеллы, а конкретно с 5 сценой. У меня никаких проблем не было.": "Some people really have trouble getting through this novel, specifically scene 5. I had no problems at all.",
-        "Одно единственное текстовое прохождение… Всё.": "Only one single text walkthrough… That's all."
+        "Одно единственное текстовое прохождение… Всё.": "Only one single text walkthrough… That's all.",
+
+        "Блок-схема (Стандартное издание)": "Flowchart (Standard Edition)",
+
+        // ===== Kanon =====
+        "Я составил блок схему Kanon…": "I made a flowchart for Kanon…",
+        "И так, было много текстовых прохождений, но в большинстве были мелкие ошибки, которые создают некоторое недопонимание.": "So, there are many text walkthroughs, but most of them contain minor errors that cause some confusion.",
+        "Возможно, это потому что я использовал стандартное издание, а они нет, но я сомневаюсь, что версии на столько отличаются!": "Maybe it's because I used the standard edition and they didn't, but I doubt the versions differ that much!",
+        "Я вам представляю прохождение блок-схему новеллы Kanon": "I present to you a flowchart walkthrough of the novel Kanon",
+        "Представляю вам блок-схему новеллы Kanon.": "Here is the flowchart for the novel Kanon."
     };
 
     function readLang() {
